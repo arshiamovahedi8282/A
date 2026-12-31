@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../includes/bootstrap.php';admin_required();if($_SERVER['REQUEST_METHOD']!=='POST')exit;check_csrf();$name=trim($_POST['name']??'');if($name!==''){$s=$pdo->prepare('INSERT INTO categories(name) VALUES(?)');$s->execute([$name]);}header('Location: index.php');

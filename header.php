@@ -1,0 +1,4 @@
+<?php $pageTitle = $pageTitle ?? setting('site_name'); ?>
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="فروش و تأمین انواع تسمه صنعتی و خودرویی از تسمه امینی"><title><?=e($pageTitle)?></title><link rel="stylesheet" href="/assets/style.css"></head><body>
+<div class="topline">تأمین تخصصی تسمه‌های صنعتی و خودرویی | مشاوره و استعلام قیمت</div>
+<header class="site-header"><a class="brand" href="/index.php"><span class="brand-mark">TA</span><span><b>تسمه امینی</b><small>AMINI BELT</small></span></a><button class="menu-toggle" aria-label="باز کردن منو">☰</button><nav class="main-nav"><a href="/index.php">خانه</a><a href="/index.php#categories">دسته‌بندی محصولات</a><a href="/index.php#brands">برندها</a><a href="/index.php#contact">تماس با ما</a></nav><a class="header-cta" href="tel:<?=e(setting('site_phone'))?>">مشاوره و خرید</a></header>

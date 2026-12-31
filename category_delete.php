@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../includes/bootstrap.php';admin_required();$id=(int)($_GET['id']??0);$s=$pdo->prepare('UPDATE products SET category_id=NULL WHERE category_id=?');$s->execute([$id]);$s=$pdo->prepare('DELETE FROM categories WHERE id=?');$s->execute([$id]);header('Location: index.php');
