@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ..:/workspaces/app
+    command: sleep infinity
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: "1"
+    volumes:
+      - ../database.sql:/docker-entrypoint-initdb.d/database.sql
+      - dbdata:/var/lib/mysql
+volumes:
+  dbdata:
