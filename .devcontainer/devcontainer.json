@@ -1,0 +1,8 @@
+{
+  "name": "ta-shop",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/app",
+  "forwardPorts": [8000],
+  "postCreateCommand": "test -f config.php || sed \"s/'localhost'/'db'/\" config.example.php > config.php"
+}
